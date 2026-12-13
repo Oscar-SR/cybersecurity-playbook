@@ -297,6 +297,13 @@ People search tools focus on identifying and correlating information related to 
 | **Key Features** | <ul><li>Rapid discovery of email addresses and subdomains</li><li>Support for multiple search engines and data sources</li><li>Lightweight and easy integration into reconnaissance workflows</li></ul> |
 | **License** | Open source |
 
+| <h2>UserSearch</h2> | |
+|---------------------|---|
+| **Description** | OSINT platform for investigators researching usernames, email addresses and phone numbers across integrated public and premium data sources. |
+| **Access** | Web: [https://usersearch.com/](https://usersearch.com/) |
+| **Key Features** | <ul><li>Username, email and phone lookups in one platform</li><li>Access to public sources and paid data providers</li><li>Case management and reporting for investigative findings</li></ul> |
+| **License** | Commercial / Freemium. Some username searches work without an account; full platform access requires an account and premium data is paid. |
+
 ## Metadata analysis
 
 | <h2>ExifTool</h2> | |
